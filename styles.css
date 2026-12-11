@@ -169,3 +169,7 @@ footer .logo{background:#fff;padding:8px 14px 8px 10px;border-radius:12px;displa
 .reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+.logo small,.btn{white-space:nowrap}
+@media (max-width:560px){.logo b{font-size:1.04rem}.logo small{letter-spacing:.2em;font-size:.5rem}.logo-svg{width:34px;height:34px}.nav-cta .btn{padding:8px 12px;font-size:.82rem;min-height:40px}.nav{gap:8px}}
+@media (max-width:360px){.nav-cta .btn{display:none}}
