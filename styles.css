@@ -173,3 +173,23 @@ footer .logo{background:#fff;padding:8px 14px 8px 10px;border-radius:12px;displa
 .logo small,.btn{white-space:nowrap}
 @media (max-width:560px){.logo b{font-size:1.04rem}.logo small{letter-spacing:.2em;font-size:.5rem}.logo-svg{width:34px;height:34px}.nav-cta .btn{padding:8px 12px;font-size:.82rem;min-height:40px}.nav{gap:8px}}
 @media (max-width:360px){.nav-cta .btn{display:none}}
+
+/* audit additions */
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:var(--ink);padding:10px 14px;border-radius:8px;z-index:100;font-weight:700}
+.skip:focus{left:12px}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;display:inline-flex;align-items:center;gap:8px;background:#25D366;color:#fff;border-radius:999px;padding:12px 16px 12px 14px;font-weight:700;font-size:.92rem;box-shadow:0 8px 24px rgba(0,0,0,.18);min-height:48px}
+.wa-float svg{width:24px;height:24px}
+.wa-float:hover{background:#1EBE5A}
+@media (max-width:560px){.wa-float span{display:none}.wa-float{padding:12px}}
+.niche-pills{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.niche-pills a{display:inline-flex;align-items:center;min-height:44px;padding:9px 15px;border-radius:999px;background:#fff;border:1px solid var(--line);font-weight:600;font-size:.92rem;box-shadow:var(--shadow);transition:border-color .15s,color .15s}
+.niche-pills li:nth-child(odd) a{border-left:4px solid var(--sky)}
+.niche-pills li:nth-child(even) a{border-left:4px solid var(--burg)}
+.niche-pills a:hover{color:var(--burg);border-color:var(--burg)}
+.aud img{aspect-ratio:16/7}
+.page-hero.slim{padding:44px 0 40px}
+.legal{max-width:820px}
+.legal h2{font-size:1.25rem;margin:28px 0 8px}
+.legal p{color:var(--muted);margin-bottom:10px}
+.legal ul.ticks{margin:6px 0 10px}
+footer{padding-bottom:84px}

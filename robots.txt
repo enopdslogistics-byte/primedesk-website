@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://primedesk.onrender.com/sitemap.xml
