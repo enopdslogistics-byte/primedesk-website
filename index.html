@@ -209,6 +209,15 @@ footer .logo{color:#fff;margin-bottom:10px}
 .social svg{width:18px;height:18px}
 .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:18px;font-size:.85rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 
+/* photos */
+.photo{display:block;width:100%;height:auto;max-width:100%;object-fit:cover;background:#E9EDF1}
+.hero-grid>*,.split>*,.grid>*,.contact-grid>*{min-width:0}
+.hero-img{aspect-ratio:4/3;border-radius:14px;margin-bottom:16px}
+.card-img{aspect-ratio:16/9;border-radius:var(--radius) var(--radius) 0 0;margin:-20px -20px 18px;width:calc(100% + 40px);max-width:none}
+.aud .card-img,.pad26 .card-img{margin:-26px -26px 18px;width:calc(100% + 52px)}
+.side-img{aspect-ratio:4/3;border-radius:16px;margin-top:20px;box-shadow:var(--shadow)}
+@media (max-width:760px){.card-img{margin:-16px -16px 14px;width:calc(100% + 32px)}.aud .card-img,.pad26 .card-img{margin:-26px -26px 16px;width:calc(100% + 52px)}}
+
 /* fade-in */
 .reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
 .reveal.in{opacity:1;transform:none}
@@ -281,6 +290,7 @@ footer .logo{color:#fff;margin-bottom:10px}
       </div>
     </div>
     <div class="hero-panel">
+      <img class="photo hero-img" src="https://images.unsplash.com/photo-1532708059644-5590ed51ce4c?auto=format&fit=crop&w=900&q=70" alt="Smiling young Nigerian woman working on a laptop" width="900" height="675" fetchpriority="high">
       <h3>VA niches we hire for and train in</h3>
       <div class="chips">
         <span class="chip">E-commerce</span><span class="chip">Project Management</span><span class="chip">Construction Ops</span>
@@ -302,6 +312,7 @@ footer .logo{color:#fff;margin-bottom:10px}
     </div>
     <div class="grid g2">
       <div class="card aud biz reveal">
+        <img class="photo card-img" src="https://images.pexels.com/photos/1181317/pexels-photo-1181317.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Business professional working on a laptop in an office" width="800" height="450" loading="lazy">
         <span class="tag">For businesses</span>
         <h3 style="font-size:1.3rem;margin-top:4px">Get dependable help, without the hiring stress</h3>
         <ul class="ticks">
@@ -312,6 +323,7 @@ footer .logo{color:#fff;margin-bottom:10px}
         <a href="#contact" class="btn btn-navy" data-who="Business">Hire a VA</a>
       </div>
       <div class="card aud va reveal">
+        <img class="photo card-img" src="https://images.unsplash.com/photo-1758612215020-842383aadb9e?auto=format&fit=crop&w=800&q=70" alt="Student learning on a laptop at a wooden desk" width="800" height="450" loading="lazy">
         <span class="tag">For aspiring VAs</span>
         <h3 style="font-size:1.3rem;margin-top:4px">Build a remote career with real, paying clients</h3>
         <ul class="ticks">
@@ -420,6 +432,7 @@ footer .logo{color:#fff;margin-bottom:10px}
       <h2>Hiring a VA through Prime Desk is simple</h2>
       <p class="lead">You tell us the work. We find the right niche-trained VA and stay involved so it keeps working.</p>
       <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px"><a href="#contact" class="btn btn-navy" data-who="Business">Hire a VA</a><a href="#contact" class="btn btn-outline" data-who="Business" data-quote="1">Get a quote</a></div>
+      <img class="photo side-img" src="https://images.unsplash.com/photo-1766066014237-00645c74e9c6?auto=format&fit=crop&w=900&q=70" alt="Smiling virtual assistant wearing a headset at a computer" width="900" height="675" loading="lazy">
     </div>
     <div class="grid steps">
       <div class="card step reveal"><h3>Tell us what you need</h3><p>A short call about your tasks, tools, working hours and budget.</p></div>
@@ -514,6 +527,7 @@ footer .logo{color:#fff;margin-bottom:10px}
         <li>Interview and trial-task preparation</li>
         <li>Support during your first weeks on the job</li>
       </ul>
+      <img class="photo side-img" src="https://images.unsplash.com/photo-1521790797524-b2497295b8a0?auto=format&fit=crop&w=800&q=70" alt="Two people shaking hands after a successful job interview" width="800" height="600" loading="lazy">
     </div>
     <div class="grid steps">
       <div class="card step reveal"><h3>Get job-ready</h3><p>Complete your training and build a profile and portfolio that show your niche skills.</p></div>
@@ -526,8 +540,8 @@ footer .logo{color:#fff;margin-bottom:10px}
 <!-- CONSULTING + PARTNERSHIPS -->
 <section>
   <div class="wrap grid g2">
-    <div class="card reveal" id="consulting" style="padding:26px">
-      <div class="icon"><svg><use href="#i-bulb"/></svg></div>
+    <div class="card reveal pad26" id="consulting" style="padding:26px">
+      <img class="photo card-img" src="https://images.pexels.com/photos/1181396/pexels-photo-1181396.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Team meeting around a table discussing business plans" width="800" height="450" loading="lazy">
       <span class="eyebrow">Consulting</span>
       <h2 style="font-size:1.6rem">Delegate with confidence</h2>
       <p>For business owners hiring a VA for the first time, or who've had a VA that didn't work out.</p>
@@ -538,8 +552,8 @@ footer .logo{color:#fff;margin-bottom:10px}
       </ul>
       <a href="#contact" class="btn btn-navy" data-who="Business" data-niche="Not sure yet">Book a consultation</a>
     </div>
-    <div class="card reveal" id="partnerships" style="padding:26px">
-      <div class="icon"><svg><use href="#i-hand"/></svg></div>
+    <div class="card reveal pad26" id="partnerships" style="padding:26px">
+      <img class="photo card-img" src="https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Partners collaborating in a modern meeting room" width="800" height="450" loading="lazy">
       <span class="eyebrow">Partnerships</span>
       <h2 style="font-size:1.6rem">Let's grow together</h2>
       <p>We work with organisations that share our goal of creating good remote work.</p>
